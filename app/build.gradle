@@ -45,5 +45,4 @@ dependencies {
     implementation 'com.github.mmin18:realtimeblurview:1.2.1'
 
     implementation 'com.tencent.tbs:tbssdk:44199'
-    implementation files('libs/NeDeepGuard-5.6.7.1.aar')
 }
